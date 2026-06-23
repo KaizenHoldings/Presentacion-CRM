@@ -934,7 +934,7 @@
         /* Recommendations & Quiz */
         .recom-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(4, 1fr);
             gap: 24px;
             margin-top: 25px;
             margin-bottom: 40px;
@@ -965,11 +965,14 @@
         }
 
         .recom-card.odoo {
-            border-top-color: var(--terra);
+            border-top-color: var(--celeste-socado);;
         }
 
         .recom-card.sap {
-            border-top-color: var(--azul-socado);
+           border-top-color: var(--celeste-socado);;
+        }
+        .recom-card.Dynamic {
+           border-top-color: var(--celeste-socado);;
         }
 
         .recom-logo-wrapper {
@@ -1400,13 +1403,13 @@
             <h2>Análisis comparativo de soluciones vigentes.</h2>
             <div class="line"></div>
             <div class="cover-date-editor">
-                <input id="cover-month" type="text" value="Mayo" aria-label="Mes de portada" oninput="saveCoverDate()">
+                <input id="cover-month" type="text" value="junio" aria-label="Mes de portada" oninput="saveCoverDate()">
                 <input id="cover-year" type="text" value="2026" aria-label="Año de portada" oninput="saveCoverDate()">
             </div>
 
             <div class="summary-bar">
                 <div class="summary-item">
-                    <strong>3</strong>
+                    <strong>4</strong>
                     <span>Plataformas Evaluadas</span>
                 </div>
                 <div class="summary-item">
@@ -1414,7 +1417,7 @@
                     <span>Foco Localización Ven.</span>
                 </div>
                 <div class="summary-item">
-                    <strong>$40 - $150+</strong>
+                    <strong>$0- $40 - $150+</strong>
                     <span>Consultoría / Hora</span>
                 </div>
                 <div class="summary-item">
@@ -1446,7 +1449,7 @@
                         de Recursos Empresariales (ERP)</strong> disponibles y vigentes en el mercado venezolano. Se
                     evalúan
                     las plataformas <strong>SAP (Business One / S/4HANA)</strong>, <strong>Profit Plus (V9.1 /
-                        Homologado)</strong> y <strong>Odoo</strong>, contrastando sus capacidades técnicas, esquemas de
+                        Homologado)</strong>, <strong>Odoo</strong> y <strong>Dynamics</strong>, contrastando sus capacidades técnicas, esquemas de
                     costos, limitaciones, tiempos de implementación y costos estimados de consultoría especializada para
                     apoyar la toma de decisiones estratégicas del negocio.</p>
             </div>
@@ -1514,6 +1517,7 @@
                 (V9.1)</button>
             <button id="tab-odoo" class="cargo-tab-btn" onclick="switchErp('odoo')">ODOO (Enterprise)</button>
             <button id="tab-sap" class="cargo-tab-btn" onclick="switchErp('sap')">SAP (Business One)</button>
+            <button id="tab-Dynamics" class="cargo-tab-btn" onclick="switchErp('Dynamics')">Dynamics</button>
         </div>
 
         <!-- PROFIT PLUS SECTION -->
@@ -1546,8 +1550,7 @@
                                         desarrollos externos complejos.
                                     </li>
                                     <li><strong>Madurez en el Mercado:</strong> Existe un ecosistema robusto de
-                                        integraciones ya probadas con sistemas de puntos de venta (POS) y
-                                        automatizaciones contables.</li>
+                                        integraciones ya probadas con este sistemas y automatizaciones contables.</li>
                                     <li><strong>Arquitectura Conocida:</strong> Basado en Microsoft SQL Server, lo que
                                         facilita enormemente el manejo de base de datos y la extracción de información
                                         por parte de TI.</li>
@@ -1564,7 +1567,7 @@
                                 <ul class="bullet-list">
                                     <li><strong>Interfaz y Modularidad Tradicional:</strong> Su arquitectura visual e
                                         interna es más rígida y menos intuitiva en comparación con soluciones modernas
-                                        en la nube.</li>
+                                        en la nube, Existe una restricción luego de la homologación que restringe la alteración de los programas una especie de congelamiento de código, para preservar la integridad de la data y su auditoría por parte del Seniat.</li>
                                     <li><strong>Movilidad Limitada:</strong> Depende fuertemente de infraestructuras
                                         locales <strong>(On-Premise)</strong> o conexiones de escritorio remoto/VPN,
                                         requiriendo mayor
@@ -1666,7 +1669,7 @@
                                     <li><strong>Riesgo de "Saturación" por Personalizaciones:</strong> Al ser un sistema
                                         tan abierto, si no se maneja una gobernanza estricta de TI, el código puede
                                         alterarse en demasía, dificultando enormemente las actualizaciones de versión
-                                        futuras.</li>
+                                        futuras, es un sistema con un alto costo de implementación.</li>
                                 </ul>
                             </div>
                         </div>
@@ -1681,21 +1684,21 @@
 
                         <div class="historical-metric">
                             <span>Licenciamiento Estimado</span>
-                            <strong id="val-odoo-license">$20 - $30 / usu-mes</strong>
+                            <strong id="val-odoo-license">$20 - $30 / usuario-mes</strong>
                             <div class="sub-note" style="color: rgba(255,255,255,0.72); margin-top: 6px;">Modelo SaaS
                                 (suscripción mensual/anual por usuario activo). Enterprise.</div>
                         </div>
 
                         <div class="historical-metric">
                             <span>Consultoría Especializada</span>
-                            <strong id="val-odoo-hour">$50 - $95 / hr</strong>
+                            <strong id="val-odoo-hour">$70 - $100 / hr</strong>
                             <div class="sub-note" style="color: rgba(255,255,255,0.72); margin-top: 6px;">Depende del
                                 nivel de Partner de Odoo seleccionado.</div>
                         </div>
 
                         <div class="historical-metric">
                             <span>Tiempo de Go-Live</span>
-                            <strong>4 a 6 Meses</strong>
+                            <strong>4 a 8 Meses</strong>
                             <div class="sub-note" style="color: rgba(255,255,255,0.72); margin-top: 6px;">Si se requiere
                                 desarrollo de integraciones específicas y estabilización de localización fiscal.</div>
                             <div class="timeline-progress-bar">
@@ -1703,7 +1706,7 @@
                             </div>
                             <div class="timeline-ticks" style="color: rgba(255,255,255,0.6);">
                                 <span>0 meses</span>
-                                <span>4-6 meses</span>
+                                <span>4-8 meses</span>
                                 <span>12 meses</span>
                             </div>
                         </div>
@@ -1812,13 +1815,102 @@
                 </div>
             </div>
         </div>
+
+        <!-- Dynamics SECTION -->
+        <div id="content-Dynamics" class="erp-detail-content active">
+            <div class="card">
+                <div class="erp-layout">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 12px;">
+                            <h3 style="font-size: 1.5rem;">Dynamics</h3>
+                        </div>
+                        <p style="font-size: 0.94rem; line-height: 1.65; color: var(--ink-soft); margin-bottom: 20px;">
+                            Microsoft Dynamics 365 Business Central Es la solución ideal para pequeñas y medianas empresas (PyMEs) o subsidiarias de corporaciones que buscan una implementación ágil. Heredero del antiguo Navision (Dynamics NAV), es un sistema todo en uno muy potente pero intuitivo. Finanzas: Manejo multi-moneda, consolidación contable básica, flujos de efectivo y activos fijos. Cadena de Suministro: Control de inventarios, compras, gestión de almacenes y órdenes de venta.
+
+Operaciones: Gestión de proyectos (tiempos y costes) y manufactura ligera.
+                        </p>
+
+                        <div class="pros-cons-grid">
+                            <div class="pro-card">
+                                <h4>
+                                    <svg class="svg-icon" viewBox="0 0 20 20">
+                                        <path
+                                            d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm-2 15l-5-5 1.41-1.41L8 12.17l7.59-7.59L17 6l-9 9z" />
+                                    </svg>
+                                    Bondades (Pros)
+                                </h4>
+                                <ul class="bullet-list">
+                                    <li><strong>Multimoneda:</strong> Maneja de forma automática transacciones simultáneas en bolívares y dólares, actualizando la tasa oficial del BCV. Cumple con el cálculo de IGTF y retenciones comerciales locales.</li>
+                                    <li><strong>Flexibilidad:</strong> Es un software accesible desde PC, tablet o celular. Permite que múltiples usuarios trabajen en tiempo real con control de permisos.</li>
+                                    <li><strong>Integración Nativa con el Ecosistema Microsoft:</strong> Sinergia con Microsoft 365 (Office): Permite extraer un listado de clientes, un diario de compras o un catálogo de cuentas directamente a Excel, editar los datos masivamente desde ahí con validación en tiempo real, y publicarlos de vuelta en el ERP con un solo clic.
+
+Seguridad Unificada (Microsoft Entra ID), La gestión de usuarios, roles de seguridad y el doble factor de autenticación (MFA) se administran desde la misma consola de TI que controla los correos de la empresa.
+
+Automatización de Procesos, gracias a su conexión con Power Automate, se pueden configurar flujos de aprobación complejos (por ejemplo, aprobación de órdenes de compra mayores a cierto monto) que llegan directamente al correo o a Microsoft Teams de los gerentes para su autorización inmediata.</li>
+                                </ul>
+                            </div>
+                            <div class="con-card">
+                                <h4>
+                                    <svg class="svg-icon" viewBox="0 0 20 20">
+                                        <path
+                                            d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm1 15H9v-2h2v2zm0-4H9V5h2v6z" />
+                                    </svg>
+                                    Limitaciones (Contras)
+                                </h4>
+                                <ul class="bullet-list">
+                                    <li><strong>El alto costo del almacenamiento en base de datos</strong> Microsoft Dataverse divide el almacenamiento en Base de Datos (tablas, transacciones), Archivos (PDFs, imágenes) y Logs (auditoría). Mientras que el espacio para archivos es económico, el costo de expansión para base de datos transaccional es sumamente elevado (alrededor de $40 USD por GB adicional al mes). Si migras un histórico muy pesado de un ERP anterior, la factura mensual puede dispararse.</li>
+                                    <li><strong>Dependencia absoluta de la conectividad:</strong> Al ser un sistema nativo SaaS (Software as a Service), si la infraestructura de conectividad de tu país o sucursal sufre caídas o alta latencia, la operabilidad del ERP se degrada..</li>
+                                    <li><strong>Cero personalización del "Core":</strong> No puedes modificar el código base de Microsoft. Absolutamente todo debe hacerse mediante Extensiones. Si bien esto protege las actualizaciones, significa que si un proceso de tu empresa choca frontalmente con la lógica nativa de Dynamics, no podrás obligar al sistema a cambiar su estructura interna; tu empresa tendrá que adaptar el proceso o construir un flujo satélite.</li>
+                                    <li><strong>No esta Homologado":</strong>Debido a esto, se requiere imperativamente de otro software o integrador que sí esté homologado para poder acoplarlo al ecosistema fiscal del SENIAT y en donde esté operando .</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="metric-widget-box">
+                        <div
+                            style="background: white; padding: 18px; border-radius: 16px; text-align: center; border: 1px solid var(--line-soft); box-shadow: 0 4px 15px rgba(6,53,71,0.03);">
+                            <img src="logos/dynamics.png" alt="Dynamics Logo"
+                                style="max-height: 52px; max-width: 100%; object-fit: contain;">
+                        </div>
+
+                        <div class="historical-metric">
+                            <span>Licenciamiento Estimado</span>
+                            <strong id="val-Dynamics-license">$60 - $100 /usuario-mes</strong>
+                            <div class="sub-note" style="color: rgba(255,255,255,0.72); margin-top: 6px;">Plan estándar mensual accesible. Incluye usuarios ilimitados, sin contratos ocultos ni cobros por volumen de transacciones.</div>
+                        </div>
+
+                        <div class="historical-metric">
+                            <span>Consultoría Especializada</span>
+                            <strong id="val-Dynamics-hour">$80 – $130 / hr</strong>
+                            <div class="sub-note" style="color: rgba(255,255,255,0.72); margin-top: 6px;">Consultores
+                                Senior Dynamics.</div>
+                        </div>
+
+                        <div class="historical-metric">
+                            <span>Tiempo de Go-Live</span>
+                            <strong>9 a 14 meses. </strong>
+                            <div class="sub-note" style="color: rgba(255,255,255,0.72); margin-top: 6px;">Es el tiempo estándar para un despliegue multi-compañía con requerimientos fiscales avanzados, gestión de almacenes (WMS) e integración profunda de procesos industriales.</div>
+                            <div class="timeline-progress-bar">
+                                <div class="timeline-fill" style="width: 80%;"></div>
+                            </div>
+                            <div class="timeline-ticks" style="color: rgba(255,255,255,0.6);">
+                                <span>0 meses</span>
+                                <span>&lt; 9 meses</span>
+                                <span>14 meses</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- SLIDE 4: MATRIZ Y SIMULADOR -->
     <section id="matriz" class="slide">
-        <h2>3. Matriz Comparativa y Simulador Presupuestario</h2>
+        <h2>3. Matriz comparativa y simulador presupuestario</h2>
         <div class="card">
-            <h3 style="font-size: 1.1rem; margin-bottom: 12px;">Matriz Comparativa de Atributos</h3>
+            <h3 style="font-size: 1.1rem; margin-bottom: 12px;">Matriz comparativa de atributos</h3>
             <div style="overflow-x: auto; margin-bottom: 30px;">
                 <table>
                     <thead>
@@ -1827,44 +1919,51 @@
                             <th>Profit Plus (V9.1)</th>
                             <th>Odoo Enterprise</th>
                             <th>SAP Business One</th>
+                            <th>Dynamics</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td class="highlight-col">Cumplimiento Fiscal Ven.</td>
-                            <td style="color: var(--verde-exito); font-weight: 600;">Excelente (Nativo)</td>
+                            <td style="color: var(--verde-exito); font-weight: 600;">Bueno (Ya implementado-debido a la Homologación)</td>
                             <td>Bueno (Depende del Partner)</td>
                             <td>Bueno (Requiere Add-on)</td>
+                            <td>Bueno (Depende del Partner)</td>
                         </tr>
                         <tr>
                             <td class="highlight-col">Arquitectura</td>
                             <td>Cliente-Servidor / SQL Server</td>
                             <td>100% Web / PostgreSQL</td>
-                            <td>En Sitio o Cloud / HANA</td>
+                            <td>En sitio o cloud / HANA</td>
+                            <td>100% Cloud (SaaS)</td>
                         </tr>
                         <tr>
                             <td class="highlight-col">Facilidad de Integración</td>
                             <td>Media - Requiere DB / APIs</td>
-                            <td style="color: var(--verde-exito); font-weight: 600;">Alta - API REST nativa</td>
+                            <td>Alta - API REST nativa</td>
                             <td>Alta - Service Layer compleja</td>
+                            <td>Baja - APIs Nativas</td>
                         </tr>
                         <tr>
                             <td class="highlight-col">Modelo de Costo</td>
-                            <td>Pago Único + Mantenimiento</td>
+                            <td>Pago único + mantenimiento</td>
                             <td>Suscripción mensual/usuario</td>
-                            <td>Alto Pago Inicial + Soporte</td>
+                            <td>Alto pago inicial + soporte</td>
+                            <td>Suscripción fija mensual+soporte</td>
                         </tr>
                         <tr>
                             <td class="highlight-col">Tiempo de Go-Live</td>
                             <td>3 - 5 meses</td>
                             <td>4 - 6 meses</td>
                             <td>6 - 12 meses</td>
+                            <td>9 - 14 meses</td> 
                         </tr>
                         <tr>
                             <td class="highlight-col">Costo Consultoría (Hora)</td>
                             <td id="table-profit-rate">$40 - $75</td>
                             <td id="table-odoo-rate">$50 - $95</td>
-                            <td id="table-sap-rate">$90 - $150+</td>
+                            <td id="table-sap-rate">$90 - $150</td>
+                            <td id="table-fina-rate">$80- $180</td>
                         </tr>
                     </tbody>
                 </table>
@@ -1908,7 +2007,7 @@
                 <div class="recom-logo-wrapper">
                     <img src="logos/SAP.png" alt="SAP">
                 </div>
-                <strong>3. Institucionalidad Absoluta</strong>
+                <strong>3. Institucionalidad absoluta</strong>
                 <div style="margin: 10px 0;"><span class="tag"
                         style="display:inline-block; margin:0; padding:4px 12px; font-size:0.7rem; background:var(--rojo-light); color:var(--rojo-alerta);">No
                         Homologado</span></div>
@@ -1916,6 +2015,18 @@
                     <strong>SAP</strong> es un sistema orientado a corporaciones y consolidación de holdings internacionales. Dado que no cuenta con localización fiscal nativa para Venezuela, requiere operar en conjunto con un software homologado o soluciones de terceros, lo que implica mayores costos de implementación y mantenimiento.
                 </p>
             </div>
+            <div class="recom-card Dynamics">
+                <div class="recom-logo-wrapper">
+                    <img src="logos/dynamics.png" alt="Dynamics">
+                </div>
+                <strong>4. Robustez corporativa y ecosistema en la nube</strong>
+                <div style="margin: 10px 0;">
+                    <span class="tag" style="display:inline-block; margin:0; padding:4px 12px; font-size:0.7rem; background:var(--rojo-light); color:var(--rojo-alerta);">No Homologado</span>
+                </div>
+                <p id="recom-Dynamics">
+                    <strong>Dynamics</strong> es un ecosistema modular de aplicaciones empresariales en la nube (SaaS) que unifica las capacidades de un ERP tradicional y un CRM, permitiendo gestionar de forma centralizada las finanzas, la cadena de suministro, las operaciones y las relaciones con los clientes sobre una única base de datos segura (Dataverse). Destaca en el mercado por su integración nativa con las herramientas de Microsoft (M365, Excel, Teams), la explotación de datos en tiempo real mediante Power BI.
+                </p>
+            </div>    
         </div>
 
         </div>
